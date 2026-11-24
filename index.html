@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6e9dc">
+  <meta name="description" content="Bếp Nhà Hẻm – góc ăn uống thân quen dành cho những buổi hẹn cùng bạn bè.">
+  <title>Bếp Nhà Hẻm | Ăn ngon, vui hết mình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="site-loader" id="siteLoader" aria-label="Đang tải trang">
+    <div class="loader-mark">B<span>H</span></div>
+    <p>Đang chuẩn bị một chút ngon lành...</p>
+    <div class="loader-track"><span></span></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Bếp Nhà Hẻm - Trang chủ">
+        <span class="brand-mark">B<span>H</span></span>
+        <span class="brand-copy"><strong>BẾP NHÀ HẺM</strong><small>Ăn ngon · Vui hết mình</small></span>
+      </a>
+
+      <button class="mobile-menu-toggle icon-button" id="mobileMenuToggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a class="nav-link active" href="#home">Trang chủ</a>
+        <a class="nav-link" href="#story">Về chúng mình</a>
+        <a class="nav-link" href="#menu">Thực đơn</a>
+        <a class="nav-link" href="#gallery">Góc Hẻm</a>
+        <a class="nav-link" href="#contact">Liên hệ</a>
+        <button class="cart-trigger" id="openCartBtn" type="button">
+          <span class="cart-icon">🛍</span><span>Giỏ hàng</span><b id="cartCount">0</b>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><i></i> Một góc nhỏ, nhiều điều vui</span>
+        <h1>Hẹn nhau ở<br><em>Bếp Nhà Hẻm.</em></h1>
+        <p class="hero-lead">Đồ ăn ngon, chuyện trò rôm rả và những khoảnh khắc giản dị bên hội bạn. Ghé Hẻm để nạp năng lượng cho một ngày thật vui nhé!</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Khám phá thực đơn <span>↗</span></a>
+          <a class="button button-quiet" href="#story">Tìm hiểu về Hẻm</a>
+        </div>
+        <div class="hero-notes">
+          <div class="avatar-stack"><span>🍳</span><span>🥤</span><span>🍟</span></div>
+          <p><strong>Món ngon mỗi ngày</strong><small>Chờ bạn ghé chơi!</small></p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img src="images/banner.jpg" alt="Banner Bếp Nhà Hẻm với món bánh mì chảo" class="hero-image">
+        </div>
+        <div class="floating-note note-top"><span>✦</span> Made with love</div>
+        <div class="floating-note note-bottom"><span>♡</span> Hẹn gặp bạn ở Hẻm</div>
+        <div class="hero-sparkle sparkle-one">✳</div>
+        <div class="hero-sparkle sparkle-two">✦</div>
+      </div>
+      <a class="scroll-cue" href="#story"><span></span> Cuộn để khám phá</a>
+    </section>
+
+    <section class="ticker" aria-label="Thông điệp">
+      <div class="ticker-track">
+        <span>ĂN NGON MỖI NGÀY</span><b>✳</b><span>GẶP NHAU Ở HẺM</span><b>✳</b><span>GOOD FOOD, GOOD MOOD</span><b>✳</b><span>ĂN NGON MỖI NGÀY</span><b>✳</b><span>GẶP NHAU Ở HẺM</span><b>✳</b>
+      </div>
+    </section>
+
+    <section class="story section-shell section-pad" id="story">
+      <div class="section-heading reveal">
+        <span class="eyebrow"><i></i> Xin chào, tụi mình là Hẻm</span>
+        <h2>Một điểm hẹn nhỏ<br><em>cho những ngày vui.</em></h2>
+      </div>
+      <div class="story-grid">
+        <div class="story-photo reveal">
+          <img src="images/feedback-4.jpg" alt="Không khí dùng bữa tại Bếp Nhà Hẻm" loading="lazy">
+          <div class="photo-stamp"><strong>HELLO</strong><small>FROM THE ALLEY</small></div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="large-copy">Có những ngày chỉ cần một món ngon, một ly nước mát và vài người bạn là đủ vui rồi.</p>
+          <p>Bếp Nhà Hẻm mong muốn trở thành một góc thân quen để bạn ghé ăn, ngồi lại trò chuyện và tận hưởng những điều giản dị. Tụi mình đang hoàn thiện từng chi tiết để mỗi lần bạn ghé đều là một trải nghiệm dễ chịu.</p>
+          <div class="story-highlights">
+            <div><span>01</span><strong>Món ngon thân quen</strong><small>Cho chiếc bụng vui vẻ</small></div>
+            <div><span>02</span><strong>Không khí gần gũi</strong><small>Thoải mái cùng hội bạn</small></div>
+          </div>
+          <a class="text-link" href="#gallery">Xem những khoảnh khắc ở Hẻm <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-shell">
+        <div class="menu-heading-row">
+          <div class="section-heading reveal">
+            <span class="eyebrow"><i></i> Ăn gì hôm nay?</span>
+            <h2>Mở menu,<br><em>chọn món thương.</em></h2>
+          </div>
+          <p class="section-intro reveal">Lướt qua thực đơn của Hẻm, chọn món bạn thích rồi thêm vào giỏ hàng. Giá và mô tả hiện là nội dung mẫu để bạn cập nhật theo menu thực tế.</p>
+        </div>
+
+        <div class="menu-toolbar reveal">
+          <div class="menu-tabs" role="tablist" aria-label="Danh mục thực đơn">
+            <button class="menu-tab active" data-category="all" role="tab" aria-selected="true">Tất cả</button>
+            <button class="menu-tab" data-category="combo" role="tab" aria-selected="false">Combo</button>
+            <button class="menu-tab" data-category="snack" role="tab" aria-selected="false">Ăn vặt</button>
+            <button class="menu-tab" data-category="drink" role="tab" aria-selected="false">Đồ uống</button>
+          </div>
+          <div class="carousel-controls">
+            <button class="round-button" id="menuPrev" aria-label="Cuộn menu sang trái">←</button>
+            <button class="round-button" id="menuNext" aria-label="Cuộn menu sang phải">→</button>
+          </div>
+        </div>
+
+        <div class="menu-carousel-wrap reveal">
+          <div class="menu-carousel" id="menuCarousel" tabindex="0" aria-label="Danh sách món ăn">
+            <article class="menu-card" data-category="combo" data-id="combo1" data-name="Combo gà giòn" data-price="59000" data-image="images/combo-1.jpg" data-description="Gà giòn rụm ăn cùng khoai tây chiên và sốt chấm.">
+              <div class="menu-card-image"><img src="images/combo-1.jpg" alt="Combo gà giòn và khoai tây chiên" loading="lazy"><span class="menu-tag">Được yêu thích</span><button class="quick-view" aria-label="Xem Combo gà giòn">↗</button></div>
+              <div class="menu-card-body"><div class="menu-card-meta"><span>COMBO</span><span>01</span></div><h3>Combo gà giòn</h3><p>Gà giòn rụm, khoai tây và sốt chấm.</p><div class="menu-card-bottom"><strong>59.000đ</strong><button class="add-to-cart" type="button" aria-label="Thêm Combo gà giòn vào giỏ">+</button></div></div>
+            </article>
+            <article class="menu-card" data-category="combo" data-id="combo2" data-name="Combo ăn vặt Hẻm" data-price="69000" data-image="images/combo-2.jpg" data-description="Một mẹt đồ chiên giòn rụm, khoai tây và tokbokki sốt cay.">
+              <div class="menu-card-image"><img src="images/combo-2.jpg" alt="Mẹt đồ chiên và khoai tây" loading="lazy"><span class="menu-tag tag-mint">Hội bạn chọn</span><button class="quick-view" aria-label="Xem Combo ăn vặt Hẻm">↗</button></div>
+              <div class="menu-card-body"><div class="menu-card-meta"><span>COMBO</span><span>02</span></div><h3>Combo ăn vặt Hẻm</h3><p>Đủ món nhâm nhi cùng hội bạn.</p><div class="menu-card-bottom"><strong>69.000đ</strong><button class="add-to-cart" type="button" aria-label="Thêm Combo ăn vặt Hẻm vào giỏ">+</button></div></div>
+            </article>
+            <article class="menu-card" data-category="combo" data-id="combo3" data-name="Combo cuộn vui vẻ" data-price="79000" data-image="images/combo-3.jpg" data-description="Kimbap, đồ chiên và món ăn kèm cho một bữa thật vui.">
+              <div class="menu-card-image"><img src="images/combo-3.jpg" alt="Các khay combo kimbap và đồ chiên" loading="lazy"><span class="menu-tag tag-lilac">Dành cho nhóm</span><button class="quick-view" aria-label="Xem Combo cuộn vui vẻ">↗</button></div>
+              <div class="menu-card-body"><div class="menu-card-meta"><span>COMBO</span><span>03</span></div><h3>Combo cuộn vui vẻ</h3><p>Kimbap, đồ chiên và món ăn kèm.</p><div class="menu-card-bottom"><strong>79.000đ</strong><button class="add-to-cart" type="button" aria-label="Thêm Combo cuộn vui vẻ vào giỏ">+</button></div></div>
+            </article>
+            <article class="menu-card" data-category="snack" data-id="snack1" data-name="Khoai tây chiên" data-price="29000" data-image="images/combo-1.jpg" data-description="Khoai tây chiên vàng giòn, dùng kèm sốt.">
+              <div class="menu-card-image"><img src="images/combo-1.jpg" alt="Khoai tây chiên" loading="lazy"><span class="menu-tag tag-mint">Ăn vặt</span><button class="quick-view" aria-label="Xem Khoai tây chiên">↗</button></div>
+              <div class="menu-card-body"><div class="menu-card-meta"><span>ĂN VẶT</span><span>04</span></div><h3>Khoai tây chiên</h3><p>Vàng giòn, thơm ngon, dễ kết hợp.</p><div class="menu-card-bottom"><strong>29.000đ</strong><button class="add-to-cart" type="button" aria-label="Thêm Khoai tây chiên vào giỏ">+</button></div></div>
+            </article>
+            <article class="menu-card" data-category="drink" data-id="drink1" data-name="Trà trái cây" data-price="25000" data-image="images/feedback-1.jpg" data-description="Ly nước mát lạnh cho buổi gặp gỡ thêm vui.">
+              <div class="menu-card-image"><img src="images/feedback-1.jpg" alt="Các ly nước trái cây" loading="lazy"><span class="menu-tag tag-lilac">Mát lạnh</span><button class="quick-view" aria-label="Xem Trà trái cây">↗</button></div>
+              <div class="menu-card-body"><div class="menu-card-meta"><span>ĐỒ UỐNG</span><span>05</span></div><h3>Trà trái cây</h3><p>Thanh mát, hợp để nhâm nhi.</p><div class="menu-card-bottom"><strong>25.000đ</strong><button class="add-to-cart" type="button" aria-label="Thêm Trà trái cây vào giỏ">+</button></div></div>
+            </article>
+          </div>
+          <div class="carousel-hint"><span>←</span> Kéo hoặc cuộn để xem thêm món <span>→</span></div>
+        </div>
+        <p class="menu-disclaimer">* Tên món và giá hiện tại là dữ liệu minh họa, cần thay bằng thực đơn chính thức trước khi công bố website.</p>
+      </div>
+    </section>
+
+    <section class="student-banner section-shell reveal">
+      <div class="student-doodle">✳</div>
+      <div><span class="eyebrow">A LITTLE TREAT FOR YOU</span><h2>Tuổi trẻ mà,<br><em>mình vui một chút!</em></h2><p>Rủ hội bạn ghé Hẻm, gọi món yêu thích và tạo thêm một kỷ niệm thật xinh.</p></div>
+      <div class="student-sticker"><span>GOOD</span><strong>VIBES</strong><small>ONLY ♡</small></div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-shell">
+        <div class="gallery-heading">
+          <div class="section-heading reveal"><span class="eyebrow"><i></i> Chuyện nhỏ ở Hẻm</span><h2>Góc Hẻm<br><em>qua từng khung hình.</em></h2></div>
+          <p class="section-intro reveal">Một chút món ngon, một chút không khí và những khoảnh khắc thường ngày. Chạm vào ảnh để xem rõ hơn nhé.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-large reveal" data-full="images/feedback-4.jpg" aria-label="Xem ảnh không gian dùng bữa"><img src="images/feedback-4.jpg" alt="Khách thưởng thức món ăn tại quán" loading="lazy"><span class="gallery-caption">Những buổi hẹn thân quen ↗</span></button>
+          <button class="gallery-item reveal" data-full="images/feedback-1.jpg" aria-label="Xem ảnh đồ uống"><img src="images/feedback-1.jpg" alt="Đồ uống được chuẩn bị" loading="lazy"><span class="gallery-caption">Một chút mát lành ↗</span></button>
+          <button class="gallery-item reveal" data-full="images/feedback-2.jpg" aria-label="Xem ảnh chuẩn bị nguyên liệu"><img src="images/feedback-2.jpg" alt="Các nguyên liệu món ăn" loading="lazy"><span class="gallery-caption">Chuẩn bị mỗi ngày ↗</span></button>
+          <button class="gallery-item reveal" data-full="images/feedback-3.jpg" aria-label="Xem ảnh chuẩn bị đồ uống"><img src="images/feedback-3.jpg" alt="Chuẩn bị nhiều ly đồ uống" loading="lazy"><span class="gallery-caption">Sẵn sàng đón bạn ↗</span></button>
+          <button class="gallery-item reveal" data-full="images/combo-3.jpg" aria-label="Xem ảnh các combo"><img src="images/combo-3.jpg" alt="Các phần combo ăn uống" loading="lazy"><span class="gallery-caption">Gọi món cùng hội bạn ↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section section-pad" id="contact">
+      <div class="section-shell visit-grid">
+        <div class="visit-copy reveal">
+          <span class="eyebrow"><i></i> Ghé Hẻm nhé!</span>
+          <h2>Đường đến<br><em>một cuộc vui.</em></h2>
+          <p>Tụi mình rất mong được gặp bạn. Cập nhật địa chỉ, giờ mở cửa và thông tin liên hệ chính thức tại đây nhé.</p>
+          <div class="contact-list">
+            <div><span class="contact-icon">⌖</span><p><small>ĐỊA CHỈ</small><strong>Đang cập nhật địa chỉ quán</strong></p></div>
+            <div><span class="contact-icon">◷</span><p><small>GIỜ MỞ CỬA</small><strong>Đang cập nhật giờ hoạt động</strong></p></div>
+            <div><span class="contact-icon">☎</span><p><small>ĐẶT MÓN / LIÊN HỆ</small><strong>Đang cập nhật số điện thoại</strong></p></div>
+          </div>
+          <div class="social-links"><a href="#" aria-label="Facebook của quán">Facebook ↗</a><a href="#" aria-label="Instagram của quán">Instagram ↗</a><a href="#" aria-label="Zalo của quán">Zalo ↗</a></div>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-placeholder"><div class="map-grid-pattern"></div><div class="map-pin">⌖</div><div class="map-label"><strong>Bếp Nhà Hẻm</strong><small>Vị trí sẽ được cập nhật</small></div><span class="map-decoration">FIND<br>YOUR<br>HAPPY<br>PLACE</span></div>
+          <div class="map-card-footer"><span>📍 Địa chỉ quán sẽ được bổ sung</span><span>SEE YOU SOON ♡</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">B<span>H</span></span><span class="brand-copy"><strong>BẾP NHÀ HẺM</strong><small>Ăn ngon · Vui hết mình</small></span></a>
+      <p>Một góc nhỏ để ăn ngon<br>và lưu lại những ngày vui.</p>
+      <a class="back-top" href="#top">Lên đầu trang ↑</a>
+    </div>
+    <div class="section-shell footer-bottom"><span>© <span id="currentYear"></span> Bếp Nhà Hẻm. Made with ♡</span><span>GOOD FOOD, GOOD MOOD.</span></div>
+  </footer>
+
+  <button class="floating-cart" id="floatingCart" aria-label="Mở giỏ hàng">🛍<span id="floatingCartCount">0</span></button>
+  <button class="back-to-top" id="backToTop" aria-label="Lên đầu trang">↑</button>
+
+  <!-- Product detail modal -->
+  <div class="modal-overlay" id="productModal" aria-hidden="true">
+    <div class="modal-card product-modal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <button class="modal-close" data-close="productModal" aria-label="Đóng">×</button>
+      <div class="product-modal-image"><img id="modalProductImage" src="" alt=""></div>
+      <div class="product-modal-content"><span class="eyebrow">MÓN NGON Ở HẺM</span><h2 id="productModalTitle">Tên món</h2><p id="modalProductDescription"></p><strong class="modal-price" id="modalProductPrice"></strong><div class="quantity-control"><span>Số lượng</span><div><button id="quantityMinus" aria-label="Giảm số lượng">−</button><b id="quantityValue">1</b><button id="quantityPlus" aria-label="Tăng số lượng">+</button></div></div><button class="button button-primary full-button" id="modalAddToCart">Thêm vào giỏ hàng <span>＋</span></button></div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Giỏ hàng" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">YOUR LITTLE PICKS</span><h2>Giỏ hàng <span id="drawerCartCount">(0)</span></h2></div><button class="modal-close" id="closeCartBtn" aria-label="Đóng giỏ hàng">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart"><span>🛍</span><h3>Giỏ hàng đang trống</h3><p>Chọn vài món ngon để bắt đầu nhé!</p><button class="button button-quiet" id="continueShopping">Khám phá thực đơn</button></div></div>
+    <div class="cart-summary"><div><span>Tạm tính</span><strong id="cartSubtotal">0đ</strong></div><p>Phí giao hàng (nếu có) sẽ được xác nhận khi liên hệ.</p><button class="button button-primary full-button" id="checkoutBtn">Tiến hành đặt món <span>↗</span></button></div>
+  </aside>
+
+  <!-- Checkout modal -->
+  <div class="modal-overlay" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close" data-close="checkoutModal" aria-label="Đóng">×</button>
+      <span class="eyebrow">ONE LAST STEP</span><h2 id="checkoutTitle">Thông tin nhận món</h2><p class="form-note">Điền thông tin để tạo bản xác nhận đơn hàng. Đây là bản demo giao diện, chưa gửi đơn đến quán.</p>
+      <form id="checkoutForm">
+        <label for="customerName">Tên của bạn</label><input id="customerName" name="name" type="text" placeholder="Bạn tên là..." required>
+        <label for="customerPhone">Số điện thoại</label><input id="customerPhone" name="phone" type="tel" placeholder="Số điện thoại liên hệ" required>
+        <label for="customerNote">Ghi chú <span>(không bắt buộc)</span></label><textarea id="customerNote" name="note" rows="3" placeholder="Ví dụ: ít cay, thêm sốt..."></textarea>
+        <button class="button button-primary full-button" type="submit">Xác nhận đơn hàng <span>♡</span></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success modal -->
+  <div class="modal-overlay" id="successModal" aria-hidden="true">
+    <div class="modal-card success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <button class="modal-close" data-close="successModal" aria-label="Đóng">×</button>
+      <div class="success-icon">✓</div><span class="eyebrow">ORDER CREATED</span><h2 id="successTitle">Cảm ơn bạn nhé!</h2><p>Đơn hàng demo đã được ghi nhận trên giao diện. Hãy kết nối hệ thống đặt hàng thật trước khi đưa website vào sử dụng.</p><div class="success-order" id="successOrderSummary"></div><button class="button button-primary full-button" data-close="successModal">Tuyệt, mình biết rồi!</button>
+    </div>
+  </div>
+
+  <!-- Image lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng ảnh">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Ảnh trước">←</button>
+    <img id="lightboxImage" src="" alt="Ảnh phóng to">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp theo">→</button>
+    <span class="lightbox-counter" id="lightboxCounter"></span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
